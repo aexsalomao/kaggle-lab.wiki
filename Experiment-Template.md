@@ -1,6 +1,6 @@
 # Experiment record template
 
-Copy this page for an experiment. Record the hypothesis before running it and complete the result afterward.
+Optional prompts for an experiment. Start with a row on the competition page: change, run reference, score, and decision. Use the fuller record below when it helps explain or reproduce the work.
 
 ## Identity and hypothesis
 

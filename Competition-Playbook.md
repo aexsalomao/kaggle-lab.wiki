@@ -1,10 +1,10 @@
 # Competition playbook
 
-Use this workflow for tabular competitions. Adjust each stage to the actual problem and document the reasons.
+Use one competition page and a notebook or script to begin. The templates are optional prompts; add detail only where it changes a decision or makes the work reproducible.
 
 ## 1. Frame the problem
 
-- Create a [competition brief](Competition-Brief-Template).
+- Write a short brief on the competition page; the [brief template](Competition-Brief-Template) can supply useful prompts.
 - Identify the prediction target, unit of observation, metric, and whether higher or lower is better.
 - Review competition rules, deadlines, allowed data, resource limits, and submission format.
 - Set an initial time and compute budget.
@@ -47,7 +47,7 @@ Use this workflow for tabular competitions. Adjust each stage to the actual prob
 
 ## 5. Run hypothesis-driven experiments
 
-- Copy the [experiment template](Experiment-Template).
+- Add a row to the competition's experiment table; use the [experiment template](Experiment-Template) when a longer record is useful.
 - State what should improve and why; choose a bounded change.
 - Compare against the same baseline and validation protocol.
 - Inspect fold variation, error slices, and resource cost as well as the aggregate metric.
@@ -66,7 +66,7 @@ Use this workflow for tabular competitions. Adjust each stage to the actual prob
 
 ## 7. Capture lessons
 
-- Complete a [retrospective](Retrospective-Template).
+- Add a few lessons to the same competition page. The [retrospective template](Retrospective-Template) is available for a larger review.
 - Identify reusable methods, utilities, and failure patterns.
 - Keep competition-specific assumptions visible when transferring an idea.
 
@@ -75,5 +75,6 @@ Use this workflow for tabular competitions. Adjust each stage to the actual prob
 - Start each work session with the objective, current baseline, and unresolved questions.
 - Prefer small changes with a reviewable diff and a stated reason.
 - Label proposals, decisions, assumptions, and observed results clearly.
+- Keep plans, results, and decisions current in the wiki; chat replies should link to the relevant page.
 - Finish a session with the current state, relevant run/artifact identifiers, and next action.
 - Update this playbook when actual use reveals a better practice.

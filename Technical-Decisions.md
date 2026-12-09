@@ -11,6 +11,7 @@ Keep confirmed choices separate from proposals. Add a dated entry when a consequ
 - **Decision:** start with a code workspace and add a dashboard later.
 - **Reason:** establish useful workflows and reliable experiment records before building a presentation layer.
 - **Consequence:** structured outputs should support a future dashboard, while its application architecture remains deferred.
+- **Update:** D004 makes a dashboard conditional on a demonstrated need, rather than a planned deliverable.
 
 ### D002 - Tabular competitions first
 
@@ -29,17 +30,36 @@ Keep confirmed choices separate from proposals. Add a dated entry when a consequ
 - **Consequence:** wiki documentation is public. GitHub stores it in its own Git repository; a local working copy lives in `wiki/` and is excluded from the main repository.
 - **Boundary:** bulk dataset and model storage is a separate decision.
 
+### D004 - Keep the foundation small
+
+- **Date:** 2026-12-09
+- **Status:** accepted direction, following the instruction to streamline and avoid overengineering
+- **Decision:** begin with one repository, a small starter, and one folder per competition. Combine experimentation and results recording in that workspace.
+- **Reason:** the initial layer diagram introduced interfaces and infrastructure before we had a repeated need.
+- **Consequence:** use ordinary folders, a notebook or script, and compact result records. Extract shared code when a second competition demonstrates reuse. Templates remain optional.
+- **Revisit when:** actual work reveals a recurring problem that the current arrangement does not handle well.
+
+## Pilot choices already exercised
+
+These are observed [Titanic pilot](Titanic-Pilot) choices, not universal requirements for every competition.
+
+| Topic | Pilot implementation |
+|---|---|
+| Environment | uv-managed standalone script, locked dependencies, Python 3.12.13. |
+| Modeling | pandas 3.1.2 and scikit-learn 1.9.1; logistic regression with fold-local preprocessing. |
+| Configuration | Small command-line arguments and explicit settings recorded in the run report. |
+| Results | Score and fold tables, validation predictions, submission file, and a JSON report. |
+| Storage | Local input/output folders excluded from the main Git repository. |
+| Execution | Local CPU run; five stratified folds with seed 42. |
+
 ## Open decisions
 
 | Topic | What needs to be decided |
 |---|---|
-| Python toolchain | Supported Python version, environment management, formatting, linting, and checks. |
-| Baseline libraries | Data handling, preprocessing, and initial estimators. |
-| Configuration | File format, overrides, and the snapshot saved for each run. |
-| Experiment records | Minimal schema, artifact layout, and whether a tracking service is useful. |
-| Data and artifact storage | Local paths, remote backup/sharing, access, and retention. |
-| Execution environment | Local-first workflow and when Kaggle-hosted execution is needed. |
-| Reference exercise | Classification/regression datasets and metrics that demonstrate the foundation. |
+| Pilot code publication | Whether to publish the existing local pilot branch to the main GitHub repository. |
+| Kaggle access and submission | How to authenticate or perform a signed-in upload of the checked submission. |
+| Reuse | Which parts deserve shared code after another competition exercises them. |
+| Remote artifact storage | Choose it when a real sharing or backup need exceeds local folders. |
 
 ## Entry template
 

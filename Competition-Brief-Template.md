@@ -1,6 +1,6 @@
 # Competition brief template
 
-Copy this page for a competition. Keep unknowns marked `TBD` until they are resolved.
+Optional prompts for a competition page. Copy only the relevant parts; one notes page and a short experiment table are enough to start. Keep material unknowns marked `TBD`.
 
 ## Overview
 

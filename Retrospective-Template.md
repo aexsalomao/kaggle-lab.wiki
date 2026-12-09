@@ -1,6 +1,6 @@
 # Retrospective template
 
-Copy this page at the end of a competition or a substantial learning milestone.
+Optional prompts for a review. A few lessons on the competition page are sufficient for a small pilot; use this fuller structure when the work justifies it.
 
 ## Context and outcome
 
